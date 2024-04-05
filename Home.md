@@ -9,4 +9,8 @@ Crearemos de forma colabolarita una Wiki que ayude a comprender la gestión del 
 
 
 Nuestras principales fuentes bibliográficas son: 
-* Libro: https://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK
+1. Libro: [SCRUM Master](https://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK)
+
+2. Libro: [SCRUM y XP desde las trincheras](http://www.proyectalis.com/wp-content/uploads/2008/02/scrum-y-xp-desde-las-trincheras.pdf)
+
+3. [Agile Alliance](https://www.agilealliance.org/)
