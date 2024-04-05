@@ -1,5 +1,6 @@
 # Resumen de contenidos
 
+
 # Glosario de términos
 
 # Diagrama conceptual
