@@ -9,5 +9,4 @@ Crearemos de forma colabolarita una Wiki que ayude a comprender la gestión del 
 
 
 Nuestras principales fuentes bibliográficas son: 
-
-Libro: https://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK
+* Libro: https://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK
