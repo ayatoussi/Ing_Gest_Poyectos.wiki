@@ -7,4 +7,4 @@ Entre paréntesis se encuentran las respectivas referencias a los usuarios de Gi
 
 Crearemos de forma colabolarita una Wiki que ayude a comprender la gestión del proyecto ágil y la metodología Scrum. 
 Nuestras principales fuentes bibliográficas son: 
-Libro: 
+Libro: https://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK
