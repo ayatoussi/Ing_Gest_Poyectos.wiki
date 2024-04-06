@@ -2,7 +2,8 @@
 
 
 # Glosario de términos
-[Glosario.pdf](file:///C:/Users/usuario/Desktop/glosario_cap2%20(1).pdf)
+[Glosario.pdf]([Ing_Gest_Poyectos](https://github.com/ayatoussi/Ing_Gest_Poyectos/tree/main)
+/glosario_cap2.pdf)
 
 
 # Diagrama conceptual
