@@ -1,4 +1,5 @@
 # Resumen de contenidos
+[Resumen.pdf](https://github.com/ayatoussi/Ing_Gest_Poyectos/blob/81d98d7e73680aefbbd6104c5751a9cc0ade75bd/resumen_cap2.pdf)
 
 
 # Glosario de términos
