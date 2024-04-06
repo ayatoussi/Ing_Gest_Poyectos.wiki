@@ -2,7 +2,7 @@
 
 
 # Glosario de términos
-[Glosario.pdf]([Ing_Gest_Poyectos](https://github.com/ayatoussi/Ing_Gest_Poyectos/tree/main)
+[Glosario.pdf](PBURGOSX/Ing_Gest_Poyectos[Ing_Gest_Poyectos](https://github.com/ayatoussi/Ing_Gest_Poyectos/tree/main)
 /glosario_cap2.pdf)
 
 
