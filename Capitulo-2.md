@@ -11,7 +11,7 @@ NO SE SI ESTA BN REFERENCIADO EL LINK?
 # Diagrama conceptual
 
 # Preguntas de comprensión
-[Preguntas.pdf](Preguntasdecomprensión_cap2.pdf) NO SE SI ESTA BN REFERENCIADO EL LINK?
+[Preguntas.pdf](https://github.com/ayatoussi/Ing_Gest_Poyectos/blob/13f0cf48e2171b02638de9da638b6d703836128e/Preguntasdecomprensi%C3%B3n_cap2.pdf) NO SE SI ESTA BN REFERENCIADO EL LINK?
 
 # Enlaces de interés
 + [https://welcomedevelopers.es/agile/el-ciclo-de-produccion-en-scrum/](https://welcomedevelopers.es/agile/el-ciclo-de-produccion-en-scrum/)
