@@ -9,7 +9,7 @@ NO SE SI ESTA BN REFERENCIADO EL LINK?
 
 
 # Diagrama conceptual
-[]
+[Diagrama_ciclo_scrum](https://github.com/ayatoussi/Ing_Gest_Poyectos/blob/c988b157671df7773a74de179c89a0b0227d6cae/esquema_cap2.png)
 
 # Preguntas de comprensión
 [Preguntas.pdf](https://github.com/ayatoussi/Ing_Gest_Poyectos/blob/13f0cf48e2171b02638de9da638b6d703836128e/Preguntasdecomprensi%C3%B3n_cap2.pdf) NO SE SI ESTA BN REFERENCIADO EL LINK?
