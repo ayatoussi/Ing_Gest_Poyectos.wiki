@@ -12,3 +12,4 @@
 # Preguntas de comprensión
 
 # Enlaces de interés
++ [https://welcomedevelopers.es/agile/el-ciclo-de-produccion-en-scrum/](https://welcomedevelopers.es/agile/el-ciclo-de-produccion-en-scrum/)
