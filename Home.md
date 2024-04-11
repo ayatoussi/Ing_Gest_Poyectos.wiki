@@ -3,6 +3,7 @@ Los participantes del mismo son:
 * Aya Toussi (@YassmineAhaitaf)
 * Yassmine Ahaitaf (@ayatoussi)
 * Cristina Galán Cascón.  (@Criisstinagalan)
+
 Entre paréntesis se encuentran las respectivas referencias a los usuarios de Github.
 
 Crearemos de forma colabolarita una Wiki que ayude a comprender la gestión del proyecto ágil y la metodología Scrum. 
