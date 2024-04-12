@@ -18,6 +18,7 @@ antítesis al enfoque de la ingeniería del software, que se centraba en la plan
 cumplimiento de plazos y presupuestos. La gestión ágil se adapta mejor a entornos cambiantes
 y de rápida evolución, permitiendo una entrega temprana de resultados y una continua mejora
 del producto. 
+
                          **Procesos y gestión predictiva:**
 La ingeniería del software surgió en los años 60 como respuesta a la necesidad de crear una
 disciplina científica que permitiera aplicar un enfoque sistemático y cuantificable al desarrollo,
@@ -39,6 +40,7 @@ asientan estos métodos: individuos e interacción por encima de procesos y herr
 software que funciona por encima de documentación exhaustiva, colaboración con el cliente
 por encima de negociación contractual y respuesta al cambio por encima de seguimiento de un
 plan.
+
 El postulado plantea que la interacción entre individuos es más importante que los procesos y
 herramientas. Aunque los procesos y herramientas son importantes, la calidad del trabajo
 depende en gran medida del talento y la motivación de las personas que los ejecutan. En el
@@ -53,6 +55,7 @@ feedback directo y la interacción con el producto son más valiosos para el éx
 que una documentación detallada. Los postulados del Manifiesto Ágil priorizan la entrega de
 valor al cliente, la interacción y colaboración entre personas, el software que funciona por
 encima de la documentación exhaustiva, y la adaptabilidad al cambio.
+
 Estos valores promueven un enfoque más flexible y centrado en el cliente en el desarrollo de
 proyectos, lo que permite ajustar y mejorar continuamente el producto a medida que se
 desarrolla. Además, la colaboración directa con el cliente ayuda a asegurar que el resultado
@@ -63,7 +66,9 @@ los procesos y herramientas. La documentación y la negociación contractual son
 pero no tanto como el producto funcional y la colaboración con el cliente. La gestión ágil no se
 enfoca en seguir un plan establecido, sino en ser capaces de anticiparse y responder a los
 cambios de manera efectiva y eficiente.
+
 **Los 12 principios del manifiesto ágil**
+
 1. Satisfacer al cliente a través de la entrega temprana y continua de software de valor.
 2. Aceptar los cambios en los requisitos, incluso si llegan tarde al desarrollo.
 3. Entregar software que funcione con frecuencia, en periodos cortos de tiempo.
@@ -104,6 +109,7 @@ procesos, el conocimiento es explícito, mientras que, en una producción basada
 personas, el conocimiento es tácito. Los dos modelos de gestión son gestión predictiva y
 gestión evolutiva. Al entender estos cinco conceptos se pueden comprender y simplificar los
 distintos marcos de trabajo existentes.
+
 Luego están los modelos de gestión: la ingeniería secuencial o gestión predictiva que busca
 resultados predecibles, empleando prácticas de planificación tradicional y producción basada
 en procesos. En el mundo del software, los principales referentes son PMI e IPMA y los
@@ -113,7 +119,9 @@ continua. Emplea una estrategia de solapamiento de las fases de trabajo y desarr
 incremental, que se puede llevar a cabo con producción basada en procesos (ingeniería
 concurrente) o en personas (agilidad). Ambos enfoques son diferentes y no hay qye
 mezclarlos.
+
 **Diferenciando prácticas de principios y valores:**
+
 En conclusión, la diferencia entre prácticas, principios y valores en el contexto de la
 metodología Scrum son las siguientes: Las prácticas son técnicas específicas de Scrum,
 mientras que los principios son guías generales que se utilizan para tomar decisiones y resolver
