@@ -1,4 +1,4 @@
-# RESUMEN DEL CAPÍTULO:
+# RESUMEN DEL CAPÍTULO
 
 La gestión ágil surge como una alternativa a la gestión predictiva, la cual se enfoca en planificar
 y cumplir con presupuestos y plazos establecidos en un entorno estable. Sin embargo, en
@@ -10,14 +10,15 @@ introducen nuevos requisitos, lo que permite la innovación y una respuesta ráp
 cambios del entorno. El cliente no necesita conocer todas las funcionalidades del producto
 final, sino que busca una primera versión con funcionalidades mínimas en poco tiempo para
 desarrollar su valor continuamente.
+
 De dónde venimos y por qué la agilidad se suele asociar con la informática:
 El conocimiento evoluciona a través de un patrón dialéctico de tesis, antítesis y síntesis, donde
 cada fase supera y trasciende la anterior. Los marcos de prácticas ágiles surgieron como
 antítesis al enfoque de la ingeniería del software, que se centraba en la planificación y
 cumplimiento de plazos y presupuestos. La gestión ágil se adapta mejor a entornos cambiantes
 y de rápida evolución, permitiendo una entrega temprana de resultados y una continua mejora
-del producto.
-Procesos y gestión predictiva:
+del producto. 
+                         **Procesos y gestión predictiva:**
 La ingeniería del software surgió en los años 60 como respuesta a la necesidad de crear una
 disciplina científica que permitiera aplicar un enfoque sistemático y cuantificable al desarrollo,
 operación y mantenimiento de sistemas informáticos. Esta estrategia se basó en la ingeniería
@@ -87,6 +88,7 @@ manufactura industrial en Japón en los años 80, y posteriormente en la industr
 a partir de 1995. Scrum ha evolucionado con las aportaciones de la comunidad de
 profesionales y se centra en ayudar a equipos a autogestionarse y mantener un flujo de avance
 continuo, produciendo resultados de forma iterativa y frecuente.
+
 **Desmontando la gestión de proyectos**
 En este apartado se resumen los principios y estrategias que subyacen en los modelos y
 prácticas de gestión de proyectos desarrollados desde los años 80. Se utilizan tres conceptos
@@ -111,7 +113,7 @@ continua. Emplea una estrategia de solapamiento de las fases de trabajo y desarr
 incremental, que se puede llevar a cabo con producción basada en procesos (ingeniería
 concurrente) o en personas (agilidad). Ambos enfoques son diferentes y no hay qye
 mezclarlos.
-Diferenciando prácticas de principios y valores
+**Diferenciando prácticas de principios y valores:**
 En conclusión, la diferencia entre prácticas, principios y valores en el contexto de la
 metodología Scrum son las siguientes: Las prácticas son técnicas específicas de Scrum,
 mientras que los principios son guías generales que se utilizan para tomar decisiones y resolver
