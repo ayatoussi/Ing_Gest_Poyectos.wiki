@@ -19,7 +19,7 @@ cumplimiento de plazos y presupuestos. La gestión ágil se adapta mejor a entor
 y de rápida evolución, permitiendo una entrega temprana de resultados y una continua mejora
 del producto. 
 
-                         **Procesos y gestión predictiva:**
+................................**Procesos y gestión predictiva:**
 La ingeniería del software surgió en los años 60 como respuesta a la necesidad de crear una
 disciplina científica que permitiera aplicar un enfoque sistemático y cuantificable al desarrollo,
 operación y mantenimiento de sistemas informáticos. Esta estrategia se basó en la ingeniería
@@ -31,7 +31,7 @@ argumentaban que la planificación predictiva no era adecuada para todos los pro
 el conocimiento tácito de las personas que realizaban el trabajo era crucial para el éxito. Los
 marcos ágiles surgieron como una antítesis a la ingeniería del software, y se enfocan en la
 flexibilidad, el trabajo en equipo y la adaptación a los cambios.
-                               **El Manifiesto Ágil**
+ ...................................**El Manifiesto Ágil**
 El Manifiesto Ágil fue creado en febrero de 2001 por 17 profesionales del software críticos de
 los modelos de producción basados en procesos. En la reunión, acuñaron el término "métodos
 ágiles" para definir a aquellos que estaban surgiendo como alternativa a las metodologías
@@ -67,7 +67,7 @@ pero no tanto como el producto funcional y la colaboración con el cliente. La g
 enfoca en seguir un plan establecido, sino en ser capaces de anticiparse y responder a los
 cambios de manera efectiva y eficiente.
 
-**Los 12 principios del manifiesto ágil**
+..............................**Los 12 principios del manifiesto ágil**
 
 1. Satisfacer al cliente a través de la entrega temprana y continua de software de valor.
 2. Aceptar los cambios en los requisitos, incluso si llegan tarde al desarrollo.
