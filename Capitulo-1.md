@@ -1,4 +1,4 @@
-#RESUMEN DEL CAPÍTULO:
+# RESUMEN DEL CAPÍTULO:
 
 La gestión ágil surge como una alternativa a la gestión predictiva, la cual se enfoca en planificar
 y cumplir con presupuestos y plazos establecidos en un entorno estable. Sin embargo, en
