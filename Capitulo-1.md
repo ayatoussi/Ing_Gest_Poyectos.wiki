@@ -19,7 +19,7 @@ cumplimiento de plazos y presupuestos. La gestión ágil se adapta mejor a entor
 y de rápida evolución, permitiendo una entrega temprana de resultados y una continua mejora
 del producto. 
 
-................................ **Procesos y gestión predictiva:**
+                        **Procesos y gestión predictiva:**
 La ingeniería del software surgió en los años 60 como respuesta a la necesidad de crear una
 disciplina científica que permitiera aplicar un enfoque sistemático y cuantificable al desarrollo,
 operación y mantenimiento de sistemas informáticos. Esta estrategia se basó en la ingeniería
@@ -67,7 +67,7 @@ pero no tanto como el producto funcional y la colaboración con el cliente. La g
 enfoca en seguir un plan establecido, sino en ser capaces de anticiparse y responder a los
 cambios de manera efectiva y eficiente.
 
-..............................**Los 12 principios del manifiesto ágil**
+**Los 12 principios del manifiesto ágil**
 
 1. Satisfacer al cliente a través de la entrega temprana y continua de software de valor.
 2. Aceptar los cambios en los requisitos, incluso si llegan tarde al desarrollo.
@@ -95,6 +95,7 @@ profesionales y se centra en ayudar a equipos a autogestionarse y mantener un fl
 continuo, produciendo resultados de forma iterativa y frecuente.
 
 **Desmontando la gestión de proyectos**
+
 En este apartado se resumen los principios y estrategias que subyacen en los modelos y
 prácticas de gestión de proyectos desarrollados desde los años 80. Se utilizan tres conceptos
 fundamentales: desarrollo, trabajo y conocimiento, y dos modelos de gestión: predictiva y
