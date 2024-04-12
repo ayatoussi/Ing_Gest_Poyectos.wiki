@@ -79,3 +79,6 @@ posibles fallos en el proceso de producción.
 * VERSION BETA: versión de software que ha pasado la etapa de prueba interna, llamada "Alfa" y ha sido lanzada a los usuarios para pruebas públicas. La versión Beta del software suele ser un prototipo del producto final destinado al lanzamiento público.
 
 * LEY DE PARKINSON: el trabajo (el alcance y el coste) tiende a expandirse hasta ocupar todo el tiempo disponible. Diagrama de árbol: en este diagrama se representa el problema como si fuera el tronco, las raíces son las causas o recursos para poder resolver el problema, y las ramas del árbol representan los posibles resultados de continuar con el problema.
+
+# Esquemas:
+
