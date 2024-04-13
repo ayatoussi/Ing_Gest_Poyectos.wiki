@@ -165,3 +165,11 @@ viable, e incrementar su valor de forma continua.
 18. ¿Por qué se destaca la importancia de adaptar las prácticas de Scrum a las necesidades específicas del proyecto o equipo?
 19. ¿Cómo se puede resumir el propósito de los 12 principios del Manifiesto Ágil?
 20. ¿Qué aspectos considera más valiosos el Manifiesto Ágil en comparación con la planificación predictiva tradicional?
+
+
+# Enlaces de Interés
+
+https://resources.scrumalliance.org/Article/key-values-principles-agile-manifesto 
+https://es.smartsheet.com/comprehensive-guide-values-principles-agile-manifesto
+https://www.g-talent.net/blogs/scrum/5-practicas-de-scrum-que-todo-desarrollador-debe-saber
+https://www.adrenalina.es/que-es-la-metodologia-scrum-definicion-y-ejemplo-practico/
