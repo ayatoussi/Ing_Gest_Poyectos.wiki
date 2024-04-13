@@ -4,48 +4,21 @@ La gestión ágil surge como una alternativa a la gestión predictiva, la cual s
 y cumplir con presupuestos y plazos establecidos en un entorno estable. Sin embargo, en
 industrias con una rápida evolución y productos abstractos, la gestión predictiva puede
 resultar ineficiente. Las empresas del conocimiento desarrollan productos basados en el
-conocimiento y necesitan estrategias que entreguen resultados pronto y permitan responder a
-los cambios. En la gestión ágil, se construye el producto al mismo tiempo que se modifican e
-introducen nuevos requisitos, lo que permite la innovación y una respuesta rápida a los
-cambios del entorno. El cliente no necesita conocer todas las funcionalidades del producto
-final, sino que busca una primera versión con funcionalidades mínimas en poco tiempo para
-desarrollar su valor continuamente.
+conocimiento y necesitan estrategias que entreguen resultados pronto y permitan responder a los cambios. En la gestión ágil, se construye el producto al mismo tiempo que se modifican e introducen nuevos requisitos, lo que permite la innovación y una respuesta rápida a los cambios del entorno. El cliente no necesita conocer todas las funcionalidades del producto final, sino que busca una primera versión con funcionalidades mínimas en poco tiempo para desarrollar su valor continuamente.
 
 De dónde venimos y por qué la agilidad se suele asociar con la informática:
-El conocimiento evoluciona a través de un patrón dialéctico de tesis, antítesis y síntesis, donde
-cada fase supera y trasciende la anterior. Los marcos de prácticas ágiles surgieron como
-antítesis al enfoque de la ingeniería del software, que se centraba en la planificación y
-cumplimiento de plazos y presupuestos. La gestión ágil se adapta mejor a entornos cambiantes
-y de rápida evolución, permitiendo una entrega temprana de resultados y una continua mejora
-del producto. 
+El conocimiento evoluciona a través de un patrón dialéctico de tesis, antítesis y síntesis, donde cada fase supera y trasciende la anterior. Los marcos de prácticas ágiles surgieron como antítesis al enfoque de la ingeniería del software, que se centraba en la planificación y cumplimiento de plazos y presupuestos. La gestión ágil se adapta mejor a entornos cambiantes y de rápida evolución, permitiendo una entrega temprana de resultados y una continua mejora del producto. 
 
 **Procesos y gestión predictiva**
 
-La ingeniería del software surgió en los años 60 como respuesta a la necesidad de crear una
-disciplina científica que permitiera aplicar un enfoque sistemático y cuantificable al desarrollo,
-operación y mantenimiento de sistemas informáticos. Esta estrategia se basó en la ingeniería
-de procesos y la gestión predictiva. Sin embargo, a medida que la disciplina evolucionaba,
-surgieron dudas y se cuestionaba si esta estrategia era la adecuada para todos los proyectos
-de software. Desde mediados de los 90 hasta 2005-2010, hubo una polarización entre los
-defensores de los modelos de procesos y los defensores de los marcos ágiles. Los críticos
-argumentaban que la planificación predictiva no era adecuada para todos los proyectos y que
-el conocimiento tácito de las personas que realizaban el trabajo era crucial para el éxito. Los
-marcos ágiles surgieron como una antítesis a la ingeniería del software, y se enfocan en la
-flexibilidad, el trabajo en equipo y la adaptación a los cambios.
+La ingeniería del software surgió en los años 60 como respuesta a la necesidad de crear una disciplina científica que permitiera aplicar un enfoque sistemático y cuantificable al desarrollo, operación y mantenimiento de sistemas informáticos. Esta estrategia se basó en la ingeniería de procesos y la gestión predictiva. Sin embargo, a medida que la disciplina evolucionaba,surgieron dudas y se cuestionaba si esta estrategia era la adecuada para todos los proyectos de software. Desde mediados de los 90 hasta 2005-2010, hubo una polarización entre los defensores de los modelos de procesos y los defensores de los marcos ágiles. Los críticos argumentaban que la planificación predictiva no era 
+adecuada para todos los proyectos y que el conocimiento tácito de las personas que realizaban el trabajo era crucial para el éxito. Los marcos ágiles surgieron como una antítesis a la ingeniería del software, y se enfocan en la flexibilidad, el trabajo en equipo y la adaptación a los cambios.
 
  **El Manifiesto Ágil**
 
-El Manifiesto Ágil fue creado en febrero de 2001 por 17 profesionales del software críticos de
-los modelos de producción basados en procesos. En la reunión, acuñaron el término "métodos
-ágiles" para definir a aquellos que estaban surgiendo como alternativa a las metodologías
-formales. El Manifiesto Ágil establece cuatro postulados que son los valores sobre los que se
-asientan estos métodos: individuos e interacción por encima de procesos y herramientas,
-software que funciona por encima de documentación exhaustiva, colaboración con el cliente
-por encima de negociación contractual y respuesta al cambio por encima de seguimiento de un
-plan.
+El Manifiesto Ágil fue creado en febrero de 2001 por 17 profesionales del software críticos de los modelos de producción basados en procesos. En la reunión, acuñaron el término "métodos ágiles" para definir a aquellos que estaban surgiendo como alternativa a las metodologías formales. El Manifiesto Ágil establece cuatro postulados que son los valores sobre los que se asientan estos métodos: individuos e interacción por encima de procesos y herramientas, software que funciona por encima de documentación exhaustiva, colaboración con el cliente por encima de negociación contractual y respuesta al cambio por encima de seguimiento de un plan.
 
-El postulado plantea que la interacción entre individuos es más importante que los procesos y
-herramientas. Aunque los procesos y herramientas son importantes, la calidad del trabajo
+El postulado plantea que la interacción entre individuos es más importante que los procesos y herramientas. Aunque los procesos y herramientas son importantes, la calidad del trabajo
 depende en gran medida del talento y la motivación de las personas que los ejecutan. En el
 desarrollo ágil, los procesos son solo una ayuda y el conocimiento y creatividad de las personas
 son valorados para lograr resultados extraordinarios. En resumen, valorar a los individuos y su
@@ -133,7 +106,7 @@ problemas dentro del marco de Scrum. Los valores son las creencias fundamentales
 sustentan los principios y prácticas de Scrum. Es importante comprender y aplicar los
 principios y valores subyacentes de Scrum, y adaptar las prácticas a las necesidades específicas
 del proyecto o equipo. 
- ## Glosario de términos
+ # Glosario de términos
 - Scrum: framework que se utiliza dentro de equipos que manejan proyectos de alta
 incertidumbre.
 - Scrum Master: Es el responsable de asegurar que el equipo Scrum esté siguiendo
@@ -167,4 +140,5 @@ talento
 viable, e incrementar su valor de forma continua.
 
 
-### 
+# Diagrama conceptual
+![Gráfica Mapa Mental Ilustrado Rosa y Amarillo](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/144664326/6931d19b-da93-4a95-8802-c4d349c035e6)
