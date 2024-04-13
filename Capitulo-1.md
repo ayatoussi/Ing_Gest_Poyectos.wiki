@@ -142,3 +142,26 @@ viable, e incrementar su valor de forma continua.
 
 # Diagrama conceptual
 ![Gráfica Mapa Mental Ilustrado Rosa y Amarillo](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/144664326/6931d19b-da93-4a95-8802-c4d349c035e6)
+![image](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/144664326/a59c561d-e382-4d24-9c7d-f40256bfcdfc)
+
+# Preguntas de Compresión
+1. ¿Cuál es el propósito principal de la gestión ágil según el texto?
+2. ¿Por qué se argumenta que la gestión predictiva puede ser ineficiente en ciertos contextos?
+3. ¿Cuándo y por quién fue creado el Manifiesto Ágil?
+4. ¿Cuáles son los cuatro postulados principales del Manifiesto Ágil?
+5. ¿Qué importancia tienen los individuos en la gestión ágil según el Manifiesto?
+6. ¿Por qué se considera que la conversación cara a cara es una forma efectiva de comunicación en el desarrollo ágil?
+7. ¿Cuál es la principal medida del progreso según el Manifiesto Ágil?
+ 8. ¿Por qué se promueve la atención continua a la excelencia técnica en la gestión ágil?
+9. ¿Cuál es el principio número 10 del Manifiesto Ágil y qué significa?
+10 . ¿Por qué se considera que los equipos autoorganizados son más efectivos en la gestión ágil?
+11. ¿Qué es Scrum y cómo se relaciona con la gestión ágil?
+12. ¿Cuál es la diferencia entre el desarrollo completo y el desarrollo incremental según el texto?
+13. ¿Por qué es importante entender los conceptos de desarrollo, trabajo y conocimiento en la gestión de proyectos?
+14. ¿Qué diferencia fundamental se establece entre la gestión predictiva y la gestión evolutiva?
+15. ¿Cuáles son los principales modelos de gestión predictiva en el mundo del software?
+16. ¿Cuál es la diferencia entre las prácticas, principios y valores en el contexto de Scrum?
+17. ¿Cuál es el enfoque principal de la ingeniería secuencial en comparación con la gestión evolutiva?
+18. ¿Por qué se destaca la importancia de adaptar las prácticas de Scrum a las necesidades específicas del proyecto o equipo?
+19. ¿Cómo se puede resumir el propósito de los 12 principios del Manifiesto Ágil?
+20. ¿Qué aspectos considera más valiosos el Manifiesto Ágil en comparación con la planificación predictiva tradicional?
