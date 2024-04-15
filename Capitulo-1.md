@@ -142,7 +142,8 @@ viable, e incrementar su valor de forma continua.
 
 # Diagrama conceptual
 ![Gráfica Mapa Mental Ilustrado Rosa y Amarillo](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/144664326/6931d19b-da93-4a95-8802-c4d349c035e6)
-![image](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/144664326/a59c561d-e382-4d24-9c7d-f40256bfcdfc)
+![Gráfico Metodología SCRUM Moderno Colorido](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/144664326/abb71623-2d1f-4bcb-899b-a78d66737602)
+
 
 # Preguntas de Compresión
 1. ¿Cuál es el propósito principal de la gestión ágil según el texto?
