@@ -170,6 +170,9 @@ viable, e incrementar su valor de forma continua.
 # Enlaces de Interés
 
 https://resources.scrumalliance.org/Article/key-values-principles-agile-manifesto   
- https://es.smartsheet.com/comprehensive-guide-values-principles-agile-manifesto
- https://www.g-talent.net/blogs/scrum/5-practicas-de-scrum-que-todo-desarrollador-debe-saber
+
+ https://es.smartsheet.com/comprehensive-guide-values-principles-agile-manifesto    
+
+ https://www.g-talent.net/blogs/scrum/5-practicas-de-scrum-que-todo-desarrollador-debe-saber    
+
  https://www.adrenalina.es/que-es-la-metodologia-scrum-definicion-y-ejemplo-practico/
