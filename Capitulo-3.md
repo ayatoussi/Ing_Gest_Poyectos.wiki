@@ -98,5 +98,13 @@ posibles fallos en el proceso de producción.
 6.¿Qué es un "Diagrama de Árbol" y para qué se utiliza?
 
 7.¿Cómo puede la práctica del Pair Programming mejorar la calidad del trabajo en un equipo de desarrollo?
+# Enlaces de interés:
+[Scrum.org](https://www.scrum.org/)
+[Agile Alliance](https://www.agilealliance.org/)
+[Agile Manifesto](https://agilemanifesto.org/)
+[Scrum Guide](https://www.scrumguides.org/)
+[Extreme Programming](https://www.extremeprogramming.org/)
+
+
 
 
