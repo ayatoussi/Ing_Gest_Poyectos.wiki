@@ -84,6 +84,7 @@ posibles fallos en el proceso de producción.
 ![image](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/127233877/3e5b3b8d-d3a7-4eb4-a6ae-4346537c8f86)
 
 #Preguntas de compresión:
+
 1.¿Cuáles son algunos de los principios clave en los que se basan los artefactos, eventos y técnicas ágiles?
 
 2.¿Qué papel desempeña la cultura empresarial en el éxito de la implementación de los principios ágiles?
