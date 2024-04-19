@@ -81,4 +81,6 @@ posibles fallos en el proceso de producción.
 * LEY DE PARKINSON: el trabajo (el alcance y el coste) tiende a expandirse hasta ocupar todo el tiempo disponible. Diagrama de árbol: en este diagrama se representa el problema como si fuera el tronco, las raíces son las causas o recursos para poder resolver el problema, y las ramas del árbol representan los posibles resultados de continuar con el problema.
 
 # Esquemas:
+![image](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/127233877/3e5b3b8d-d3a7-4eb4-a6ae-4346537c8f86)
+
 
