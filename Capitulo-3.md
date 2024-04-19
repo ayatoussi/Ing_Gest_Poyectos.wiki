@@ -83,4 +83,19 @@ posibles fallos en el proceso de producción.
 # Diagrama conceptual:
 ![image](https://github.com/ayatoussi/Ing_Gest_Poyectos/assets/127233877/3e5b3b8d-d3a7-4eb4-a6ae-4346537c8f86)
 
+#Preguntas de compresión:
+1.¿Cuáles son algunos de los principios clave en los que se basan los artefactos, eventos y técnicas ágiles?
+
+2.¿Qué papel desempeña la cultura empresarial en el éxito de la implementación de los principios ágiles?
+
+3.¿Cuáles son los roles principales en el marco de trabajo Scrum y cuáles son sus responsabilidades?
+
+4.¿Qué técnicas y prácticas se utilizan comúnmente para flexibilizar el marco de trabajo Scrum?
+
+5.¿Cuál es la diferencia entre una versión "Alfa" y una versión "Beta" de un software?
+
+6.¿Qué es un "Diagrama de Árbol" y para qué se utiliza?
+
+7.¿Cómo puede la práctica del Pair Programming mejorar la calidad del trabajo en un equipo de desarrollo?
+
 
